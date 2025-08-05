@@ -23,7 +23,11 @@ dist-ssr
 *.sln
 *.sw?
 
+# Ignore __pycache__ folders everywhere
+__pycache__/
 
-__pycache__
-venv
-__init__.py
+# Ignore backend/venv folder
+backend/venv/
+
+# Do NOT ignore __init__.py files anywhere
+!__init__.py
