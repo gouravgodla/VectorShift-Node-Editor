@@ -1,0 +1,6 @@
+{
+  "name": "VectorShift Node Editor",
+  "description": "A node-based pipeline editor created for the VectorShift technical assessment. It features a flexible node abstraction, dynamic text nodes, and a sleek, modern UI designed to demonstrate frontend engineering best practices.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
